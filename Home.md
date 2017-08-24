@@ -1,3 +1,3 @@
 ## LSWiki - A wiki oficial da Disciplina de Leitura de Software - 2017/2 (by: _[Erick Vieira](https://github.com/erickvieira)_)
 ### Tópicos:
-* Comandos úteis para o console do Linux;
+* [Comandos úteis para o console do Linux](https://github.com/erickvieira/ls2017/wiki/comandos-linux);

@@ -21,53 +21,31 @@
 ***
 ### Divisão e Escolha
 * **App Definition & Development**:
-    * **Database & Data Warehouse**:
-        * _MariaDB_:
-    * **Streaming**:
-        * _DataFlow_:
-    * **SCM**:
-        * _GitHub_:
-    * **Registery Devices**:
-        * _Google Registery_:
-    * **Application Definition**:
-        * _Bitnami_:
+    * **Database & Data Warehouse**: ................................. _MariaDB_
+    * **Streaming**: ................................................ _DataFlow_
+    * **SCM**: ........................................................ _GitHub_
+    * **Registery Devices**: ................................ _Google Registery_
+    * **Application Definition**: .................................... _Bitnami_
 * **Orchestration & Management**:
-    * **Scheduling & Orchestration**:
-        * _Nomad_:
-    * **Cordination & Service Discovery**:
-        * _Consul_:
-    * **Service Management**:
-        * _WeaveFlux_:
+    * **Scheduling & Orchestration**: .................................. _Nomad_
+    * **Cordination & Service Discovery**: ............................ _Consul_
+    * **Service Management**: ...................................... _WeaveFlux_
 * **Runtime**:
-    * **Cloud-Native Storage**:
-        * _REX-Ray_:
-    * **Container Runtime**:
-        * _Container d_:
-    * **Cloud-Native Network**:
-        * _CNI_:
+    * **Cloud-Native Storage**: ...................................... _REX-Ray_
+    * **Container Runtime**: ..................................... _Container d_
+    * **Cloud-Native Network**: .......................................... _CNI_
 * **Povisioning**:
-    * **Bare Metal**:
-        * _Maas_:
-    * **Infr. Automation**:
-        * _Juju_:
-    * **Host Management / Tooling**:
-        * _SaltStack_:
-    * **CI / CD**:
-        * _Travis_:
-    * **CI / CD Security**:
-        * _Vault_:
+    * **Bare Metal**: ................................................... _Maas_
+    * **Infr. Automation**: ............................................. _Juju_
+    * **Host Management / Tooling**: ............................... _SaltStack_
+    * **CI / CD**: .................................................... _Travis_
+    * **CI / CD Security**: ............................................ _Vault_
 * **Public Cloud**:
-    * **Clouds**:
-        * _Google Cloud Platform_:
+    * **Clouds**: ...................................... _Google Cloud Platform_
 * **Platform**:
-    * **PaSS / Container Service**:
-        * _Docker_:
-    * **Serverless / Event-based**:
-        * _Firebase_:
+    * **PaSS / Container Service**: ................................... _Docker_
+    * **Serverless / Event-based**: ................................. _Firebase_
 * **Observability & Analiysis**:
-    * **Monitoring**:
-        * _StakDriver_:
-    * **Logging**:
-        * _Loggly_:
-    * **Tracing**:
-        * _Jaeger_:
+    * **Monitoring**: ............................................. _StakDriver_
+    * **Logging**: .................................................... _Loggly_
+    * **Tracing**: .................................................... _Jaeger_

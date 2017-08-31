@@ -1,11 +1,12 @@
 ## Ferramentas do Cloud Native Landscape Project - 30 de Agosto de 2017  
 ![](https://raw.githubusercontent.com/cncf/landscape/master/landscape/CloudNativeLandscape_v0.9.6.jpg)  
+   _Fonte da imagem: https://github.com/cncf/landscape_
 ***
 ### Produtos reconhecidos/produtos na figura: 3/264  
 * **MySQL**  
 * **PostgreSQL**  
 * **GitHub**  
-
+***
 ### Produtos Pessoalmente Interessantes  
 1. **MariaDB**: Um Banco de Dados, surgido a partir de um _fork_ do MySQL, cujo criador é o mesmo do próprio MySQL ([Michael 'Monty' Widenius](https://pt.wikipedia.org/wiki/Michael_Widenius)). O objetivo inicial do projeto era ser uma cópia fiel do produto original, mas sob licença GLP v2. Os usuários (desenvolvedores) geralmente buscam o MariaDB por conta de seus pacotes adicionais de segurança, que são perceptivelmente mais robustos que os originais; todas as versões do MariaDB são lançadas já com os pacotes herdados do MySQL adjunto às melhorias implementadas pelos desenvolvedores.  
 2. **Bitbucket**: Um sistema gerenciador de repositórios que, diferentemente do GitHub mescla influências tanto do próprio Git quanto do Mercurial (que é um sistema de controle de versão distribuído). Além do sistema de controle de versão próprio, o Bitbucket suporta ainda retrocompatibilidade com o sistema padrão do Git. Além disso, o projeto foi majoritariamente escrito utilizando Python.  
@@ -16,4 +17,4 @@
 7. **Vault**: Uma ferramenta que permite armazenar, de maneira segura, senhas e chaves de usuários que utilizem os softwares aos quais está vinculada. Basicamente, a ferramenta faz tanto o papel de um "cofre" para armazenar os segredos do software, como também uma espécie de segurança privado que controla o acesso à essas informações por parte de terceiros.  
 8. **Google Cloud**:  
 9. **loggly**:  
-10. **Ainda a escolher**:  
+10. **Ubuntu Cloud**:  

@@ -19,3 +19,55 @@
 9. **Loggly**: Um gerenciador de logs de erros que permite ao usuário concentrar informações de logs de micro serviços espalhados em vários servidores de maneira fácil e rápida. Basicamente, todas as informações são dispostas no painel e podem ser filtradas de acordo com as especificidades de cada serviço.  
 10. **Ubuntu Cloud Computing**: Um sistema de armazenamento e gerenciamento de arquivos em núvem provido pela Canonical, mesma mantenedora do sistema operacional Ubuntu e de diversos outros projetos de código aberto. Atualmente o UCC conta com serviços padronizados para rodar em conformidade com os serviços da Amazon: Amazon S3 e Amazon EC2. Recentemente, a Canonical anunciou uma parceria com os desenvolvedores do OpenStack, gerando inclusive uma versão híbrida de seus sistemas, voltada para alto desempenho das máquinas.  
 ***
+### Divisão e Escolha
+* **App Definition & Development**:
+    * **Database & Data Warehouse**:
+        * _MariaDB_:
+    * **Streaming**:
+        * _DataFlow_:
+    * **SCM**:
+        * _GitHub_:
+    * **Registery Devices**:
+        * _Google Registery_:
+    * **Application Definition**:
+        * _Bitnami_:
+* **Orchestration & Management**:
+    * **Scheduling & Orchestration**:
+        * _Nomad_:
+    * **Cordination & Service Discovery**:
+        * _Consul_:
+    * **Service Management**:
+        * _WeaveFlux_:
+* **Runtime**:
+    * **Cloud-Native Storage**:
+        * _REX-Ray_:
+    * **Container Runtime**:
+        * _Container d_:
+    * **Cloud-Native Network**:
+        * _CNI_:
+* **Povisioning**:
+    * **Bare Metal**:
+        * _Maas_:
+    * **Infr. Automation**:
+        * _Juju_:
+    * **Host Management / Tooling**:
+        * _SaltStack_:
+    * **CI / CD**:
+        * _Travis_:
+    * **CI / CD Security**:
+        * _Vault_:
+* **Public Cloud**:
+    * **Clouds**:
+        * _Google Cloud Platform_:
+* **Platform**:
+    * **PaSS / Container Service**:
+        * _Docker_:
+    * **Serverless / Event-based**:
+        * _Firebase_:
+* **Observability & Analiysis**:
+    * **Monitoring**:
+        * _StakDriver_:
+    * **Logging**:
+        * _Loggly_:
+    * **Tracing**:
+        * _Jaeger_:

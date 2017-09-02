@@ -1,0 +1,1 @@
+Orientações/Ementa/Atividades podem ser consultadas [aqui](inf.ufg.br/~fabio/leitura).

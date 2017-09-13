@@ -20,35 +20,35 @@
 10. **Ubuntu Cloud Computing**: Um sistema de armazenamento e gerenciamento de arquivos em núvem provido pela Canonical, mesma mantenedora do sistema operacional Ubuntu e de diversos outros projetos de código aberto. Atualmente o UCC conta com serviços padronizados para rodar em conformidade com os serviços da Amazon: Amazon S3 e Amazon EC2. Recentemente, a Canonical anunciou uma parceria com os desenvolvedores do OpenStack, gerando inclusive uma versão híbrida de seus sistemas, voltada para alto desempenho das máquinas.  
 ***
 ### Divisão e Escolha
-* **App Definition & Development**:
-    * **Database & Data Warehouse**: ................................. _MariaDB_
-    * **Streaming**: ................................................ _DataFlow_
-    * **SCM**: ........................................................ _GitHub_
-    * **Registery Devices**: ................................ _Google Registery_
-    * **Application Definition**: .................................... _Bitnami_
-* **Orchestration & Management**:
-    * **Scheduling & Orchestration**: .................................. _Nomad_
-    * **Cordination & Service Discovery**: ............................ _Consul_
-    * **Service Management**: ...................................... _WeaveFlux_
-* **Runtime**:
-    * **Cloud-Native Storage**: ...................................... _REX-Ray_
-    * **Container Runtime**: ..................................... _Container d_
-    * **Cloud-Native Network**: .......................................... _CNI_
-* **Povisioning**:
-    * **Bare Metal**: ................................................... _Maas_
-    * **Infr. Automation**: ............................................. _Juju_
-    * **Host Management / Tooling**: ............................... _SaltStack_
-    * **CI / CD**: .................................................... _Travis_
-    * **CI / CD Security**: ............................................ _Vault_
-* **Public Cloud**:
-    * **Clouds**: ...................................... _Google Cloud Platform_
-* **Platform**:
-    * **PaSS / Container Service**: ................................... _Docker_
-    * **Serverless / Event-based**: ................................. _Firebase_
-* **Observability & Analiysis**:
-    * **Monitoring**: ............................................. _StakDriver_
-    * **Logging**: .................................................... _Loggly_
-    * **Tracing**: .................................................... _Jaeger_
+`App Definition & Development:`  
+`    Database & Data Warehouse: ................................. MariaDB`  
+`    Streaming: ................................................ DataFlow`  
+`    SCM: ........................................................ GitHub`  
+`    Registery Devices: ................................ Google Registery`  
+`    Application Definition: .................................... Bitnami`  
+`Orchestration & Management:`  
+`    Scheduling & Orchestration: .................................. Nomad`  
+`    Cordination & Service Discovery: ............................ Consul`  
+`    Service Management: ...................................... WeaveFlux`  
+`Runtime:`  
+`    Cloud-Native Storage: ...................................... REX-Ray`  
+`    Container Runtime: ..................................... Container d`  
+`    Cloud-Native Network: .......................................... CNI`  
+`Povisioning:`  
+`    Bare Metal: ................................................... Maas`  
+`    Infr. Automation: ............................................. Juju`  
+`    Host Management / Tooling: ............................... SaltStack`  
+`    CI / CD: .................................................... Travis`  
+`    CI / CD Security: ............................................ Vault`  
+`Public Cloud:`  
+`    Clouds: ...................................... Google Cloud Platform`  
+`Platform:`  
+`    PaSS / Container Service: ................................... Docker`  
+`    Serverless / Event-based: ................................. Firebase`  
+`Observability & Analiysis:`  
+`    Monitoring: ............................................. StakDriver`  
+`    Logging: .................................................... Loggly`  
+`    Tracing: ..................................................... Jaege`  
 ***
 ### Justificativas e Considerações Finais  
 É evidente que essas ferramentas são muito importantes em suas respectivas áreas. No entanto, as tendências atuais apontam para um futuro em que o mercado preze mais por desenvolvedores especializados em áreas específicas do que programadores _completos_, que, embora conheçam **N** linguagens de programação e **N³** ferramentas, não são efetivamente produtivos nem em **1/10 N** delas. Tendo isso em vista e tomando como foco para a minha carreira profissional, não vejo porque me preocupar tanto em conhecer uma infinidade de áreas e suas respectivas ferramentas; já que é mais saudável eleger algumas e se concentrar em ser bom nelas.  

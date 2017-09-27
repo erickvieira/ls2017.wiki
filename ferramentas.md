@@ -48,7 +48,7 @@ Platform:
 Observability & Analiysis:  
     Monitoring: ............................................. StakDriver  
     Logging: .................................................... Loggly  
-    Tracing: ..................................................... Jaege</pre></code>  
+    Tracing: ..................................................... Jaege</code></pre>  
 ***
 ### Justificativas e Considerações Finais  
 É evidente que essas ferramentas são muito importantes em suas respectivas áreas. No entanto, as tendências atuais apontam para um futuro em que o mercado preze mais por desenvolvedores especializados em áreas específicas do que programadores _completos_, que, embora conheçam **N** linguagens de programação e **N³** ferramentas, não são efetivamente produtivos nem em **1/10 N** delas. Tendo isso em vista e tomando como foco para a minha carreira profissional, não vejo porque me preocupar tanto em conhecer uma infinidade de áreas e suas respectivas ferramentas; já que é mais saudável eleger algumas e se concentrar em ser bom nelas.  
